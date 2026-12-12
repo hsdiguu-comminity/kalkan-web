@@ -37,8 +37,7 @@ export default function ToolsPage() {
 
       <section className="grid grid-cols-1 gap-4 sm:grid-cols-2">
         {securityTools.map((tool) => {
-          const isSelected = selectedTool?.id === tool.id;
-
+         
           return (
             <article
               key={tool.id}
